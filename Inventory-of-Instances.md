@@ -1,5 +1,3 @@
-# Inventory of Instances
-
 The `Get-VSSetupInstance` cmdlets is the primary way to discover installed instances. By default, only launchable instances - product instances that might have generated some install warnings but otherwise should work - are enumerated.
 
 ## General queries
