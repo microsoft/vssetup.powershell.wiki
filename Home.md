@@ -6,3 +6,14 @@ You can find a number of examples how you might use these cmdlets.
 
 * [[Inventory of Instances]]
 * [[Selecting an Instance]]
+
+## Related
+
+Visit the following projects and packages for more information about Visual Studio 2017 including setup.
+
+### Packages
+
+The following packages are used directly or indirectly by this project.
+
+* [Microsoft.VisualStudio.Setup.Configuration.Native](https://www.nuget.org/packages/Microsoft.VisualStudio.Setup.Configuration.Native/)
+* [Microsoft.VisualStudio.Setup.Configuration.Interop](https://www.nuget.org/packages/Microsoft.VisualStudio.Setup.Configuration.Interop/)
