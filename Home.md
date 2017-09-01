@@ -11,6 +11,14 @@ You can find a number of examples how you might use these cmdlets.
 
 Visit the following projects and packages for more information about Visual Studio 2017 including setup.
 
+### Projects
+
+The following projects also use the packages below and provide different functionality from which you may derive or use as-is.
+
+* [vswhere](https://github.com/Microsoft/vswhere)
+* [vs-setup-samples](https://github.com/Microsoft/vs-setup-samples)
+* [VSIXBootstrapper](https://github.com/Microsoft/vsixbootstrapper)
+
 ### Packages
 
 The following packages are used directly or indirectly by this project.
