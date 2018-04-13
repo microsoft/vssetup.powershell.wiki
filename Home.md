@@ -6,6 +6,7 @@ You can find a number of examples how you might use these cmdlets.
 
 * [[Inventory of Instances]]
 * [[Selecting an Instance]]
+* [[Cloning an Instance]]
 
 ## Related
 
