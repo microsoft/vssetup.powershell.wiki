@@ -29,7 +29,7 @@ $response = @{
     channelUri = $instance.ChannelUri
     channelId = $instance.ChannelId
     productId = $instance.Product.Id
-    add = $($instance.Packages | where-object { @('Workload', 'Component') -contains $_.Type } | select -expand Id)
+    add = $($instance.Packages | where-object { @('Workload', 'Component') -contains $_.Type -and !$_.IsExtension } | select -expand Id)
     addProductLang = @('en-US')
 }
 
